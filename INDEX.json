@@ -1,0 +1,101 @@
+[
+ {
+  "bundle": "soo-self-originating-2026-11-29",
+  "seal": "OMEGA-000000896",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T11:03:40Z",
+  "sealed_merkle_root": "1848e46c042da3dc6684afde516b73bfa52bee409109ac439338a49f0a943240",
+  "root_matches": true,
+  "study_verdict": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+ },
+ {
+  "bundle": "ror3-protocol-ablation-2026-12-01",
+  "seal": "OMEGA-000001558",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T15:59:36Z",
+  "sealed_merkle_root": "240cd41e3f36016877d6809e0417ee1a8ed0bc5bcf62b83bdb437e2ef8ae4eaf",
+  "root_matches": true,
+  "study_verdict": "UNPAIRED_EFFECT_ONLY"
+ },
+ {
+  "bundle": "org2-quantitative-organism-2026-11-29",
+  "seal": "OMEGA-000000936",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T14:39:08Z",
+  "sealed_merkle_root": "734e7a044bcdf05bb1ad1e7594627f52fa8e7f23ed4a455412ebeb5c173337bd",
+  "root_matches": true,
+  "study_verdict": "CROSS_DOMAIN_CYCLE_VERIFIED"
+ },
+ {
+  "bundle": "org1-cognitive-organism-2026-11-29",
+  "seal": "OMEGA-000000930",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T14:02:21Z",
+  "sealed_merkle_root": "20c54b3f21afa3ba234ce0bffbc88f2a188f42c4b9230adcc9bd3f0ce508551b",
+  "root_matches": true,
+  "study_verdict": "ORGANISM_CYCLE_VERIFIED"
+ },
+ {
+  "bundle": "lse-registry-lease-2026-11-28",
+  "seal": "OMEGA-000000852",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-28T22:53:40Z",
+  "sealed_merkle_root": "9ee234c9228b54c0680d04f5fe1eeb229731003b818b6d04df641f72bbcb3c85",
+  "root_matches": true,
+  "study_verdict": "REGISTRY_LEASE_SUPPORTED"
+ },
+ {
+  "bundle": "iocp3-governed-campaign-2026-11-29",
+  "seal": "OMEGA-000000956",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T17:53:05Z",
+  "sealed_merkle_root": "dc85978a1c7f64dd021aa07c7f45157954cf02bb1f600e7fef1381db04f0410e",
+  "root_matches": true,
+  "study_verdict": "GOVERNED_CAMPAIGN_VERIFIED"
+ },
+ {
+  "bundle": "iocp2-benchmark-reproduction-2026-11-29",
+  "seal": "OMEGA-000000950",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T17:04:20Z",
+  "sealed_merkle_root": "77c4a0b8c93c71b09f6b247d5443805da470350d50ce988e0e789e140f20fdd0",
+  "root_matches": true,
+  "study_verdict": "OPERATIONAL_BENCHMARK_REPRODUCTION_VERIFIED"
+ },
+ {
+  "bundle": "hpx-operator-headroom-2026-11-30",
+  "seal": "OMEGA-000001036",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T17:06:50Z",
+  "sealed_merkle_root": "4b522cabb85ee1f49a50d3f5419372e16db21131af7693bc35bdfde0cec5ad41",
+  "root_matches": true,
+  "study_verdict": "HEADROOM_MEASURED_POLICY_SELECTION_UNREACHABLE"
+ },
+ {
+  "bundle": "gmr-governed-mission-receipt-2026-11-28",
+  "seal": "OMEGA-000000725",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-28T12:46:09Z",
+  "sealed_merkle_root": "9bece4e7ec6ac861f7b8c56103a4aba89cbf7727967237902697be3f2c13edbe",
+  "root_matches": true,
+  "study_verdict": "GOVERNED_MISSION_RECEIPT_SUPPORTED"
+ },
+ {
+  "bundle": "dg7-decision-grade-2026-11-30",
+  "seal": "OMEGA-000001029",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T16:00:26Z",
+  "sealed_merkle_root": "277d2c02257e267c8e4d6c7dde5184bea2f1d15fb3f23884059367f4266e0b57",
+  "root_matches": true,
+  "study_verdict": "DECISION_GRADE_DISCOVERY_SUPPORTED"
+ },
+ {
+  "bundle": "cgo-curriculum-organism-2026-11-28",
+  "seal": "OMEGA-000000782",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-28T15:06:43Z",
+  "sealed_merkle_root": "b8912f542cdb606a257a03a31a2a3d384b1962d44b7f03cf295952a016da514b",
+  "root_matches": true,
+  "study_verdict": "CURRICULUM_GOVERNED_RSI_SUPPORTED"
+ }
+]

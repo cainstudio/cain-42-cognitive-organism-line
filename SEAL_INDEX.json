@@ -1,0 +1,141 @@
+{
+ "schema": "cain42.omega_publication_seals.subset.v1",
+ "meaning": "The OMEGA seal recorded for each bundle in this repository, copied from the public seal index. A seal certifies that CAIN-42 re-ran the bundle's own verifier and the IP guard at sealed_at; it is not proof the claim is true.",
+ "seals": {
+  "soo-self-originating-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/soo-self-originating-2026-11-29/",
+   "decision_id": "fd_995d2b0fe06243e98cb0fe22",
+   "ip_flagged": 0,
+   "merkle_root": "1848e46c042da3dc6684afde516b73bfa52bee409109ac439338a49f0a943240",
+   "seal_label": "OMEGA-000000896",
+   "seal_number": 896,
+   "sealed_at": "2026-11-29T11:03:40Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_soo_offline.py: exit 0 \u00b7 SOO verifier: 75/75"
+  },
+  "ror3-protocol-ablation-2026-12-01": {
+   "seal_label": "OMEGA-000001558",
+   "seal_number": 1558,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "240cd41e3f36016877d6809e0417ee1a8ed0bc5bcf62b83bdb437e2ef8ae4eaf",
+   "verifier": "recorded seal (entry rebuilt from the signed seal file)",
+   "ip_flagged": 0,
+   "decision_id": "fd_0e9bb760a80e4afda0d393c4",
+   "sealed_at": "2026-12-01T15:59:36Z",
+   "bundle": "https://clawx.click/evidence/ror3-protocol-ablation-2026-12-01/",
+   "restored_from_signed_seal": true
+  },
+  "org2-quantitative-organism-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/org2-quantitative-organism-2026-11-29/",
+   "decision_id": "fd_f73cc810e73f47dfbb2ac087",
+   "ip_flagged": 0,
+   "merkle_root": "734e7a044bcdf05bb1ad1e7594627f52fa8e7f23ed4a455412ebeb5c173337bd",
+   "seal_label": "OMEGA-000000936",
+   "seal_number": 936,
+   "sealed_at": "2026-11-29T14:39:08Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_org2_offline.py: exit 0 \u00b7 17 passed, 0 failed"
+  },
+  "org1-cognitive-organism-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/org1-cognitive-organism-2026-11-29/",
+   "decision_id": "fd_07388c5ea6be4d39a0834947",
+   "ip_flagged": 0,
+   "merkle_root": "20c54b3f21afa3ba234ce0bffbc88f2a188f42c4b9230adcc9bd3f0ce508551b",
+   "seal_label": "OMEGA-000000930",
+   "seal_number": 930,
+   "sealed_at": "2026-11-29T14:02:21Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_org1_offline.py: exit 0 \u00b7 19 passed, 0 failed"
+  },
+  "lse-registry-lease-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/lse-registry-lease-2026-11-28/",
+   "decision_id": "fd_dbdb86be46064bd69973461c",
+   "ip_flagged": 0,
+   "merkle_root": "9ee234c9228b54c0680d04f5fe1eeb229731003b818b6d04df641f72bbcb3c85",
+   "seal_label": "OMEGA-000000852",
+   "seal_number": 852,
+   "sealed_at": "2026-11-28T22:53:40Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_lse_offline.py: exit 0 \u00b7 61/61 checks passed"
+  },
+  "iocp3-governed-campaign-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/iocp3-governed-campaign-2026-11-29/",
+   "decision_id": "fd_7bf5505538d241a0ab2b65b5",
+   "ip_flagged": 0,
+   "merkle_root": "dc85978a1c7f64dd021aa07c7f45157954cf02bb1f600e7fef1381db04f0410e",
+   "seal_label": "OMEGA-000000956",
+   "seal_number": 956,
+   "sealed_at": "2026-11-29T17:53:05Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_iocp3_offline.py: exit 0 \u00b7 }"
+  },
+  "iocp2-benchmark-reproduction-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/iocp2-benchmark-reproduction-2026-11-29/",
+   "decision_id": "fd_1aeb357a78754476935170bc",
+   "ip_flagged": 0,
+   "merkle_root": "77c4a0b8c93c71b09f6b247d5443805da470350d50ce988e0e789e140f20fdd0",
+   "seal_label": "OMEGA-000000950",
+   "seal_number": 950,
+   "sealed_at": "2026-11-29T17:04:20Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_iocp2_offline.py: exit 0 \u00b7 }"
+  },
+  "hpx-operator-headroom-2026-11-30": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/hpx-operator-headroom-2026-11-30/",
+   "decision_id": "fd_9a5ed301bb0c46e18f42727e",
+   "ip_flagged": 0,
+   "merkle_root": "4b522cabb85ee1f49a50d3f5419372e16db21131af7693bc35bdfde0cec5ad41",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000001036",
+   "seal_number": 1036,
+   "sealed_at": "2026-11-30T17:06:50Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  },
+  "gmr-governed-mission-receipt-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/gmr-governed-mission-receipt-2026-11-28/",
+   "decision_id": "fd_e796ffa1b0124af8bbe40ce5",
+   "ip_flagged": 0,
+   "merkle_root": "9bece4e7ec6ac861f7b8c56103a4aba89cbf7727967237902697be3f2c13edbe",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000725",
+   "seal_number": 725,
+   "sealed_at": "2026-11-28T12:46:09Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  },
+  "dg7-decision-grade-2026-11-30": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/dg7-decision-grade-2026-11-30/",
+   "decision_id": "fd_03ccce3120394fd2b6b1b75d",
+   "ip_flagged": 0,
+   "merkle_root": "277d2c02257e267c8e4d6c7dde5184bea2f1d15fb3f23884059367f4266e0b57",
+   "seal_label": "OMEGA-000001029",
+   "seal_number": 1029,
+   "sealed_at": "2026-11-30T16:00:26Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_dg7_offline.py: exit 0 \u00b7 }"
+  },
+  "cgo-curriculum-organism-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/cgo-curriculum-organism-2026-11-28/",
+   "decision_id": "fd_309a36b258184bef8e6dd27c",
+   "ip_flagged": 0,
+   "merkle_root": "b8912f542cdb606a257a03a31a2a3d384b1962d44b7f03cf295952a016da514b",
+   "seal_label": "OMEGA-000000782",
+   "seal_number": 782,
+   "sealed_at": "2026-11-28T15:06:43Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_curriculum_offline.py: exit 0 \u00b7 {\"checks\": \"done\", \"failures\": [], \"verdict\": \"CURRICULUM_GOVERNED_RSI_SUPPORTED\"}"
+  }
+ }
+}
