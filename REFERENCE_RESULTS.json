@@ -1,0 +1,150 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 11,
+  "PASS": 11,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 11,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "cgo-curriculum-organism-2026-11-28",
+   "seal": "OMEGA-000000782",
+   "listing": "MANIFEST.json",
+   "files_verified": 14,
+   "verifier": "verify_curriculum_offline.py",
+   "tail": "{\"checks\": \"done\", \"failures\": [], \"verdict\": \"CURRICULUM_GOVERNED_RSI_SUPPORTED\"}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 6.04
+  },
+  {
+   "bundle": "dg7-decision-grade-2026-11-30",
+   "seal": "OMEGA-000001029",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_dg7_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.53
+  },
+  {
+   "bundle": "gmr-governed-mission-receipt-2026-11-28",
+   "seal": "OMEGA-000000725",
+   "listing": "GMR_MANIFEST.json",
+   "files_verified": 15,
+   "verifier": "verify_gmr_offline.py",
+   "tail": "41/41 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.93
+  },
+  {
+   "bundle": "hpx-operator-headroom-2026-11-30",
+   "seal": "OMEGA-000001036",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_hpx_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.4
+  },
+  {
+   "bundle": "iocp2-benchmark-reproduction-2026-11-29",
+   "seal": "OMEGA-000000950",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_iocp2_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.93
+  },
+  {
+   "bundle": "iocp3-governed-campaign-2026-11-29",
+   "seal": "OMEGA-000000956",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_iocp3_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.1
+  },
+  {
+   "bundle": "lse-registry-lease-2026-11-28",
+   "seal": "OMEGA-000000852",
+   "listing": "MANIFEST.json",
+   "files_verified": 15,
+   "verifier": "verify_lse_offline.py",
+   "tail": "61/61 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 25.9
+  },
+  {
+   "bundle": "org1-cognitive-organism-2026-11-29",
+   "seal": "OMEGA-000000930",
+   "listing": "MANIFEST.json",
+   "files_verified": 38,
+   "verifier": "verify_org1_offline.py",
+   "tail": "19 passed, 0 failed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.55
+  },
+  {
+   "bundle": "org2-quantitative-organism-2026-11-29",
+   "seal": "OMEGA-000000936",
+   "listing": "MANIFEST.json",
+   "files_verified": 88,
+   "verifier": "verify_org2_offline.py",
+   "tail": "17 passed, 0 failed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.42
+  },
+  {
+   "bundle": "ror3-protocol-ablation-2026-12-01",
+   "seal": "OMEGA-000001558",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_leve10c_offline.py",
+   "tail": "OK",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.39
+  },
+  {
+   "bundle": "soo-self-originating-2026-11-29",
+   "seal": "OMEGA-000000896",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_soo_offline.py",
+   "tail": "SOO verifier: 75/75",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 2.03
+  }
+ ]
+}
