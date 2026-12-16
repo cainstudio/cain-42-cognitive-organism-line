@@ -29,6 +29,9 @@ PASS means the published records are intact and internally consistent. It does n
 
 ## Honesty
 
-These are constructed or benchmark microcosms unless a bundle says otherwise. They are **not** AGI, not a certified capability, and not a third-party audit. A seal proves CAIN-42 re-ran the bundle's own verifier and the IP guard at sealing time; it is not proof that a claim about the world is true. External reviewer attestations: **0**.
+These are constructed or benchmark microcosms unless a bundle says otherwise. They are **not** AGI, not a certified capability, and not a third-party audit. A seal proves CAIN-42 re-ran the bundle's own verifier and the IP guard at sealing time; it is not proof that a claim about the world is true. External verification of this repository: open.
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
